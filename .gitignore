@@ -1,0 +1,70 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node / frontend tooling
+node_modules/
+.npm/
+.pnpm-store/
+.next/
+.nuxt/
+.output/
+coverage/
+
+# Local databases and application state
+*.db
+*.sqlite
+*.sqlite3
+data/local/
+instance/
+state/local/
+
+# Logs, temporary files, and caches
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local machine configuration
+.local/
+.local-config/
